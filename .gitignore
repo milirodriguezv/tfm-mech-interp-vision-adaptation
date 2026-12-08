@@ -1,0 +1,20 @@
+# Entornos y cachés
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Datos y pesos pesados: no se suben al repo
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.npy
+
+# Registros de experimentos
+wandb/
+mlruns/
+
+# Sistema
+.DS_Store

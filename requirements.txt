@@ -1,0 +1,9 @@
+# ViT-Prisma desde GitHub: la versión de PyPI (0.1.4) está desactualizada
+vit-prisma @ git+https://github.com/Prisma-Multimodal/ViT-Prisma.git
+huggingface_hub
+torch
+torchvision
+matplotlib
+numpy
+tqdm
+jupyter

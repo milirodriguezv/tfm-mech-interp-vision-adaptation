@@ -1,0 +1,14 @@
+# Primera configuración de prueba: SAE recomendado por ViT-Prisma para empezar
+modelo: open-clip:laion/CLIP-ViT-B-32-DataComp.XL-s13B-b90K   # se lee también de sae.cfg.model_name
+sae:
+  repo_id: prisma-multimodal/sparse-autoencoder-clip-b-32-sae-vanilla-x64-layer-11-hook_resid_post-l1-1e-05
+  archivo_pesos: weights.pt
+  archivo_config: config.json
+  capa: 11
+  punto: resid_post
+datos:
+  dataset: imagenette        # subconjunto de 10 clases de ImageNet, liviano
+  tamano: 160px
+  split: val
+  n_imagenes: 1000
+semilla: 0
